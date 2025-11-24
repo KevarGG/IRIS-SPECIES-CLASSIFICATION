@@ -46,5 +46,6 @@ Cada muestra incluye cuatro características:
 
 1. **Clonar el repositorio:**
    ```bash
-   git clone <url-del-repositorio>
+   git clone <https://github.com/KevarGG/IRIS-SPECIES-CLASSIFICATION>
+
    cd iris-classification
